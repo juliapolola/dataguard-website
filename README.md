@@ -1,45 +1,40 @@
-# DATAGUARD: website
+# DATAGUARD
 
-Site estático em HTML, CSS e JavaScript, sem dependências nem passo de compilação.
+Website and visual identity for DATAGUARD, a fictional B2B cybersecurity company based in Brussels.
 
-## Ver no computador
+**[View the live website →](https://juliapolola.github.io/dataguard-website/)**
 
-Abra `index.html` no browser. Também pode usar um servidor local:
+## Made with AI
 
-    python3 -m http.server 8000
+I created this project with Claude, Anthropic's AI assistant.
 
-e abrir http://localhost:8000
+- **My role:** the brief, the creative direction, the choices of style and content, and the review of each version.
+- **AI's role:** the logo and graphic elements, the page designs, the copy, the translation into English and the code.
 
-## Pôr online
+The design evolved over several rounds of feedback, page by page.
 
-Envie todo o conteúdo desta pasta para o alojamento (Netlify, Vercel, GitHub Pages, cPanel…), com `index.html` na raiz.
+## About the project
 
-## Estrutura
+- Five responsive pages: Home, Services, Industries, About us and Contact
+- Interactive patterns built from the brand's octagonal module
+- Plain HTML, CSS and JavaScript, with no dependencies
 
-| Ficheiro | Conteúdo |
+DATAGUARD is not a real company. The address and phone number are placeholders, and the contact form does not send messages. The cybersecurity figures come from real sources, linked on the About us page.
+
+## Files
+
+| File | Content |
 |---|---|
-| `index.html` | Home |
-| `services.html` | Services |
-| `industries.html` | Industries |
-| `about.html` | About us |
-| `contact.html` | Contact |
-| `css/style.css` | Todos os estilos. Cores e espaços estão em `:root` |
-| `js/main.js` | Padrão de módulos, painéis, avaliação de camadas e formulário |
-| `assets/` | Fontes, imagens, logótipos e ícone |
+| `index.html`, `services.html`, `industries.html`, `about.html`, `contact.html` | The five pages |
+| `style.css` | All styles; brand colours and spacing are at the top |
+| `main.js` | Module patterns, panels, layer check and contact form |
+| `.svg`, `.jpg`, `.woff2` files | Logo, graphics, images and fonts |
 
-O cabeçalho e o rodapé repetem-se nas cinco páginas: uma alteração ao menu faz-se em todas.
+To view the website locally, download the files and open `index.html`.
 
-## Antes de publicar
+To receive messages from the form, set `data-endpoint` in `contact.html` to a service that accepts JSON by POST.
 
-1. **Formulário.** Enquanto `data-endpoint` estiver vazio em `contact.html`, a mensagem de sucesso aparece mas **nada é enviado**. Coloque ali o endereço de um serviço que aceite JSON por POST (o seu servidor, Formspree ou semelhante):
+## Credits
 
-       <form class="form" data-endpoint="https://…" …>
-
-   Campos enviados: `name`, `company`, `email`, `phone`, `service`, `message`, `consent`.
-2. **Contactos.** A morada e o telefone no rodapé são exemplos.
-3. **Privacidade.** O formulário recolhe dados pessoais: junte uma política de privacidade e ligue-a ao texto de consentimento.
-
-## Licenças
-
-- Hubot Sans e Mona Sans: SIL Open Font License 1.1 (em `assets/fonts/`).
-- `it-office.jpg`: fotografia de cottonbro studio, Pexels. As pessoas não são colaboradores da DATAGUARD.
+- Office photo: cottonbro studio, Pexels
+- Fonts: Hubot Sans and Mona Sans, SIL Open Font License 1.1 (licence files included)
