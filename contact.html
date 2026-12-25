@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | DATAGUARD</title>
+  <meta name="description" content="Get in touch with DATAGUARD and request a consultation.">
+  <meta property="og:title" content="Contact | DATAGUARD">
+  <meta property="og:description" content="Get in touch with DATAGUARD and request a consultation.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#08090A">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html" aria-label="DATAGUARD, home">
+      <img src="assets/images/logo.svg" alt="" width="190" height="21">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="about.html">About us</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="contact">
+      <h1>GET IN TOUCH WITH US</h1>
+
+      <!-- Preencha data-endpoint com o endereço do serviço que recebe os pedidos (ver README.md) -->
+      <form class="form" data-endpoint="" method="post" novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="company">Company (optional)</label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>Not sure yet</option>
+            <option>Cybersecurity</option>
+            <option>Data Protection</option>
+            <option>Cloud Security</option>
+            <option>Security Audits</option>
+            <option>IT Consulting</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <label class="consent" for="consent">
+          <input id="consent" name="consent" type="checkbox" value="yes" required>
+          I consent to the processing of this data so that you can respond to my request.
+        </label>
+        <button class="button button--submit" type="submit">SEND</button>
+        <p class="form__error" role="alert"></p>
+      </form>
+
+      <div class="form-success" role="status" tabindex="-1" hidden>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#4A6CDF" d="M24 0h52l24 24v52l-24 24h-52l-24-24v-52z"/><path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="square" d="M27 51 43 67 74 34"/></svg>
+        <p>Email received. Our consultants will be in touch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <p class="site-footer__tagline">We protect<br>what you can’t see.</p>
+      <address>
+        Example Street 00, 1000 Brussels<br>
+        +32 2 000 00 00<br>
+        info@dataguard.tech
+      </address>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <img class="site-footer__logo" src="assets/images/logo-white.svg" alt="DATAGUARD" width="904" height="100">
+  </footer>
+</body>
+</html>
